@@ -8,10 +8,15 @@ list_of_files = [
     "src/__init__.py",
     "src/helper.py",
     "src/ai_function.py",
+    "src/database.py",
+    "src/chatbot.py",
+    "tests/__init__.py",
+    "tests/test_chatbot.py",
     ".env",
     "setup.py",
     "app.py",
     "research/trials.ipynb",
+    "pytest.ini",
     "test.py"
     
 ]
